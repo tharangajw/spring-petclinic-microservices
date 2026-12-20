@@ -60,7 +60,6 @@ public record OwnerDetails(
             return this;
         }
 
-        //scddsvdv
         public OwnerDetailsBuilder firstName(String firstName) {
             this.firstName = firstName;
             return this;
