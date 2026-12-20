@@ -50,6 +50,7 @@ public class Visit {
 
     public Integer getId() {
         return this.id;
+        System.out.println("Hello World");
     }
 
     public Date getDate() {
