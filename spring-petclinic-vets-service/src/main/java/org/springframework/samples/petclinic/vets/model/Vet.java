@@ -90,6 +90,7 @@ public class Vet {
 
     public void setId(Integer id) {
         this.id = id;
+        System.out.println("vets check");
     }
 
     public void setFirstName(String firstName) {
@@ -99,4 +100,5 @@ public class Vet {
     public void setLastName(String lastName) {
         this.lastName = lastName;
     }
+    
 }
