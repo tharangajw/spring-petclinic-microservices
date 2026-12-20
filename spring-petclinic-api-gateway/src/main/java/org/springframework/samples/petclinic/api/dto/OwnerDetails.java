@@ -60,6 +60,7 @@ public record OwnerDetails(
             return this;
         }
 
+        //owner details builder
         public OwnerDetailsBuilder firstName(String firstName) {
             this.firstName = firstName;
             return this;
