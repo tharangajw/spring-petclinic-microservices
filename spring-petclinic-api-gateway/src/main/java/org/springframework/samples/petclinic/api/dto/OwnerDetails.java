@@ -15,9 +15,9 @@
  */
 package org.springframework.samples.petclinic.api.dto;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
-
 import java.util.List;
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 /**
  * @author Maciej Szarlinski
@@ -60,7 +60,7 @@ public record OwnerDetails(
             return this;
         }
 
-        //owner details builder
+        //scddsvdv
         public OwnerDetailsBuilder firstName(String firstName) {
             this.firstName = firstName;
             return this;
