@@ -91,6 +91,7 @@ public class Vet {
     public void setId(Integer id) {
         this.id = id;
         System.out.println("vets check");
+        System.out.println("vets check");
     }
 
     public void setFirstName(String firstName) {
