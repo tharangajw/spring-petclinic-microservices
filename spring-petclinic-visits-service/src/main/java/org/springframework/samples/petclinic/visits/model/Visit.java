@@ -56,19 +56,22 @@ public class Visit {
     @Column(name = "pet_id")
     private int petId;
 
+    //get id
     public Integer getId() {
         return this.id;
-        System.out.println("Visit ID: " + id);
     }
 
+    //get date
     public Date getDate() {
         return this.date;
     }
 
+    //get descriptions
     public String getDescription() {
         return this.description;
     }
 
+    //get petId
     public int getPetId() {
         return this.petId;
     }
