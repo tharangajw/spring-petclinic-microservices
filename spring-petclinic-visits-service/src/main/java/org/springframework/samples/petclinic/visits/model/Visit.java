@@ -71,6 +71,7 @@ public class Visit {
         return this.description;
     }
 
+    //get petId
     public int getPetId() {
         return this.petId;
     }
