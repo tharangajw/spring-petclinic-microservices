@@ -61,6 +61,7 @@ public class Visit {
         return this.id;
     }
 
+    //get date
     public Date getDate() {
         return this.date;
     }
