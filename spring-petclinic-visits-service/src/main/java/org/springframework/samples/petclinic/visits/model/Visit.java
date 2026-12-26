@@ -66,6 +66,7 @@ public class Visit {
         return this.date;
     }
 
+    //get description
     public String getDescription() {
         return this.description;
     }
