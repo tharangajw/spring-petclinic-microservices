@@ -76,6 +76,7 @@ public class Visit {
         return this.petId;
     }
 
+    //set id
     public void setId(Integer id) {
         this.id = id;
     }

@@ -73,6 +73,7 @@ public class Owner {
         return this.pets;
     }
 
+    //get list of pets sorted by name
     public List<Pet> getPets() {
         final List<Pet> sortedPets = new ArrayList<>(getPetsInternal());
         PropertyComparator.sort(sortedPets, new MutableSortDefinition("name", true, true));
